@@ -11,6 +11,19 @@ Codex plugin and skills for turning public Bruno Simon project evidence into age
 
 ## How to use
 
+Install globally for Codex:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/angziii/bruno-simon-lab/main/install.sh | bash
+```
+
+Or clone this repository and open it in Codex:
+
+```bash
+git clone https://github.com/angziii/bruno-simon-lab.git
+cd bruno-simon-lab
+```
+
 Open this repository in Codex and use one of the skills directly:
 
 ```text
@@ -22,3 +35,5 @@ Use $bruno-portfolio-builder to review this Three.js portfolio for interaction, 
 ```
 
 The plugin entry is registered in `.agents/plugins/marketplace.json`. Public GitHub stars and source notes were snapshotted on 2026-05-19, so refresh them before using exact current counts.
+
+The installer copies the plugin to `~/plugins/bruno-simon-method` and updates `~/.agents/plugins/marketplace.json`. Run it again to update an existing install.
