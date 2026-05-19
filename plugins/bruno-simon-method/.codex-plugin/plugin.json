@@ -1,0 +1,44 @@
+{
+  "name": "bruno-simon-method",
+  "version": "0.1.0",
+  "description": "Skills and source notes for planning, building, and reviewing Bruno Simon-inspired creative 3D web projects.",
+  "author": {
+    "name": "Local Codex workspace",
+    "email": "",
+    "url": ""
+  },
+  "homepage": "https://bruno-simon.com",
+  "repository": "",
+  "license": "UNLICENSED",
+  "keywords": [
+    "bruno-simon",
+    "creative-coding",
+    "threejs",
+    "webgl",
+    "webgpu",
+    "portfolio"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bruno Simon Method",
+    "shortDescription": "Creative 3D web project direction and portfolio building skills.",
+    "longDescription": "A local plugin that packages Bruno Simon-inspired project direction, public-source evidence, and implementation guidance for interactive Three.js/WebGL/WebGPU portfolio projects. It separates observed facts from inferred working principles and avoids copying Bruno's assets or exact compositions.",
+    "developerName": "Local Codex workspace",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Research",
+      "Planning",
+      "Review",
+      "Implementation"
+    ],
+    "websiteURL": "https://bruno-simon.com",
+    "privacyPolicyURL": "",
+    "termsOfServiceURL": "",
+    "defaultPrompt": [
+      "Use Bruno's method to critique this 3D portfolio concept.",
+      "Plan a shippable interactive portfolio MVP.",
+      "Review this Three.js world for polish and performance."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bruno Portfolio Builder"
+  short_description: "Build Bruno-inspired interactive 3D portfolios"
+  default_prompt: "Use $bruno-portfolio-builder to implement this interactive 3D portfolio MVP."

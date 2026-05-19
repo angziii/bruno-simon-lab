@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bruno Creative Director"
+  short_description: "Plan and review Bruno-inspired creative web projects"
+  default_prompt: "Use $bruno-creative-project-director to turn this 3D web idea into a shippable creative plan."
